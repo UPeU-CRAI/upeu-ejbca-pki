@@ -1,0 +1,4 @@
+# Ejemplo de configuración web EJBCA (sin secretos)
+# Ajustar de acuerdo al entorno antes de aplicar.
+web.reqcertindb=false
+web.nonhttpstemporaryredirect=false

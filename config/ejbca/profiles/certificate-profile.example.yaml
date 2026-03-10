@@ -1,0 +1,16 @@
+name: TLS_SERVER_BASELINE
+availableKeyAlgorithms:
+  - RSA2048
+  - ECDSA_P256
+validity: "365d"
+keyUsage:
+  - digitalSignature
+  - keyEncipherment
+extendedKeyUsage:
+  - serverAuth
+subjectDnPolicy:
+  required:
+    - CN
+  optional:
+    - O
+    - C
