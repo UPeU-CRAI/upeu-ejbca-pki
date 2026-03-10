@@ -1,0 +1,11 @@
+name: END_ENTITY_TLS
+usernamePattern: "svc-<team>-<name>"
+allowBatchGeneration: false
+requireKeyRecovery: false
+subjectDnFields:
+  CN:
+    required: true
+  O:
+    required: false
+  C:
+    required: false
